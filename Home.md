@@ -2,8 +2,8 @@ Welcome to the groupe32DevWeb wiki!
 
 # Besoins:
 Notre client, patron d’une petite boulangerie, nous a  demandé de mettre en place un site internet avec plusieurs fonctionnalitées précises. Ce site devra reprendre les points suivants: 
-1. L’information 
-1. 1. Les produits disponibles 
+## 1. L’information 
+### 1. Les produits disponibles 
 1. 2. Les prix des produits 
 1. 3. Les news et promotions
 1. 4. Menu de sandwich
