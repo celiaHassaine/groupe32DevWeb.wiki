@@ -22,8 +22,8 @@ c.	Compte utilisateur
 
 # User Stories:
 
-•En tant que visiteur, je souhaite avoir accès à la liste des produits de la boulangerie afin de savoir ce qu’elle propose à la vente via le site.
-•En tant que visiteur, je souhaite avoir accès aux prix des produits de la boulangerie afin de pouvoir prévisualisé le montant total d’une commande.
+* •En tant que visiteur, je souhaite avoir accès à la liste des produits de la boulangerie afin de savoir ce qu’elle propose à la vente via le site.
+* •En tant que visiteur, je souhaite avoir accès aux prix des produits de la boulangerie afin de pouvoir prévisualisé le montant total d’une commande.
 •En tant que visiteur, je souhaite avoir une page d’information afin d’être facilement tenu au courant des promotions et informations que la boulangerie pourrait communiquer.
 •En tant que visiteur, je souhaite avoir accès à la liste des sandwichs de la semaine afin de connaître les compositions de ces derniers.
 •En tant que visiteur, je souhaite avoir la localisation de la boulangerie afin de pouvoir connaître les itinéraires possibles.
