@@ -12,7 +12,7 @@ Nous avons mis en place une application news, grâce à elle, nous affichons la 
 ## Frontend
 
 Nos pages HTML sont en place et reliées grâce à un template (base.html).
-Nous avons un premier propotype de magasin pour nos commandes. Celui-ci est rendu interactif via notre framework Vue.
+Nous avons un premier prototype de magasin pour nos commandes. Celui-ci est rendu interactif via notre framework Vue.
 
 ## TODO list
 
