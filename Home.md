@@ -2,11 +2,11 @@ Welcome to the groupe32DevWeb wiki!
 
 # Besoins:
 Notre client, patron d’une petite boulangerie, nous a  demandé de mettre en place un site internet avec plusieurs fonctionnalitées précises. Ce site devra reprendre les points suivants: 
-1.  L’information 
-``Les produits disponibles
-``Les prix des produits 
-``Les news et promotions
-``Menu de sandwich
+1.  L’information:
+1. 1. Les produits disponibles
+1. 2. Les prix des produits 
+1. 3. Les news et promotions
+1. 4. Menu de sandwich
 2.	La visibilité de la boulangerie et du site
  .	Implémentation de google map pour situer le commerce
 a.	Les différents moyen de contacter la boulangeries (email, téléphone, address,...) 
@@ -41,4 +41,3 @@ c.	Compte utilisateur
 * En tant qu’utilisateur, je souhaite pouvoir créer un compte utilisateur afin de pouvoir m’identifier lors des commandes en ligne.
 * En tant qu’utilisateur, je souhaite avoir un système de panier pour mes commandes afin de savoir le montant auquel je suis en ajoutant les produits.
 * En tant qu’utilisateur, je dois avoir accès aux moyens de paiements afin de pouvoir payer ma commande.
-
