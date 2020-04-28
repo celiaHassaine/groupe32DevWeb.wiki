@@ -5,15 +5,16 @@ Notre client, patron d’une petite boulangerie, nous a  demandé de mettre en p
  1.2.  Mettre à disposition un menu des sandwichs proposés chaque semaine .<br>
  1.3.  Permettre l’affichage de communications à destination des clients.<br><br>
 
-2. **La visibilité de la boulangerie et du site:<br>**
- 2.1. Implémentation de google map pour situer le commerce.<br>
- 2.2. Les différents moyen de contacter la boulangeries (email, téléphone, address,...). <br>
- 2.3. Optimiser le référencement du site.<br><br>
-3. **Accessibilité:<br>**
- 3.1. Heures d’ouvertures.<br>
- 3.2. Agendas.<br><br>
-4. **Commandes:<br>**
- 4.1. panier.<br>
- 4.2. paiement.<br>
- 4.3. Menu permettant la sélection des produits.<br>
- 4.4. Compte utilisateur.<br><br>
+2. **Améliorer la visibilité de la boulangerie.<br>**
+ 2.1. Optimisation du référencement sur internet.<br>
+ 2.2. Mettre à disposition les différents moyens de contacter la boulangerie. <br>
+ 2.3. Mettre à disposition les différents réseaux sociaux de la boulangerie <br><br>
+
+3. **Informer à propos de l’accessibilité. <br>**
+ 3.1. Mettre à disposition les heures d’ouvertures de la boulangerie<br>
+ 3.2. Mettre à disposition la localisation de la boulangerie .<br><br>
+
+4. **Permettre la prise de commande en ligne<br>**
+ 4.1. Permettre la sélection de produits dans un catalogue<br>
+ 4.2. Permettre la création d’une commande (Panier)<br>
+ 4.3. Permettre le paiement de la commande enregistrée<br>
