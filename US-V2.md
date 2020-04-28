@@ -32,12 +32,34 @@ Notre client, patron d’une petite boulangerie, nous a  demandé de mettre en p
 
 1.3.2. En tant que patron de la boulangerie, je souhaite avoir une page où poster toutes les informations et communications à destination des clients, afin de transmettre d’éventuelles promotions ou messages importants comme par exemple un changement d’horaire temporaire. <br><br>
 
-2.1.1. <br><br>
+2.1.1. En tant que client, je souhaite pouvoir trouver facilement le site de la boulangerie sur internet, afin de ne pas perdre du temps à le chercher pour avoir les informations dont j’ai besoin.<br><br>
 
-2.1.2. <br><br>
+2.1.2. En tant que patron de la boulangerie, je souhaite améliorer mon référencement sur internet, afin que les clients me retrouvent plus facilement et que le site apparaisse le plus rapidement possible en cas de recherche. <br><br>
 
-2.2.1. <br><br>
+2.2.1. En tant que client je souhaite pouvoir avoir accès aux différents moyens de contacter la boulangerie, afin de pouvoir faire une réservation/une commande mais aussi poser une question à distance.<br><br>
 
-2.2.2. <br><br>
+2.2.2. En tant que patron de la boulangerie, je souhaite que les différents moyens pour contacter la boulangerie soient accessibles, afin que les clients puissent passer des commandes, faire des réservations ou poser des questions.<br><br>
 
-2.3.1. <br><br>
+2.3.1. En tant que client, je souhaite connaître les réseaux sociaux utilisés par ma boulangerie, afin de les suivre et avoir accès aux informations par d’autres moyens.<br><br>
+
+2.3.2. En tant que patron de la boulangerie, je souhaite que les différents réseaux sociaux de la boulangerie soient indiqués sur le site afin que les clients puissent nous suivre ou laisser des avis en fonction du réseau.<br><br>
+
+3.1.1. En tant que client, je souhaite que les horaires de la boulangerie soient visibles, afin de savoir quand je peux m’y rendre ou les contacter.<br><br>
+
+3.1.2. En tant que patron de la boulangerie, je souhaite que les horaires fixes soient visibles sur le site, afin que les clients puissent en prendre connaissance à tout moment.<br><br>
+
+3.2.1. En tant que client,je souhaite avoir accès à l’adresse de la boulangerie, afin d’en prendre connaissance dans le cas où elle met inconnue.<br><br>
+
+3.2.2. En tant que patron de la boulangerie, je souhaite que l’adresse de la boulangerie soit visible sur le site et si possible avoir une carte avec la localisation, afin que les clients qui ne connaissent pas puissent savoir comment s’y rendre et avoir une visualisation du chemin. <br><br>
+
+4.1.1. En tant que client, je souhaite avoir un catalogue interactif avec les produits disponibles, afin de pouvoir passer une commande en ligne.<br><br>
+
+4.1.2. En tant que patron de la boulangerie, je souhaite mettre un catalogue des produits que je propose, afin que les clients puissent faire la sélection pour leur commande en ligne.<br><br>
+
+4.2.1. En tant que client, je souhaite pouvoir créer un panier où mettre tous les articles que je sélectionne, afin d’en faire une commande que je pourrais envoyer à la boulangerie.<br><br>
+
+4.2.2. En tant que patron de la boulangerie, je souhaite que les clients, voulant commander en ligne, puissent faire un panier, afin d’y enregistrer tous les articles faisant partis de leur commande.<br><br>
+
+4.3.1. En tant que client, je souhaite avoir la possibilité de payer une commande en ligne afin de ne plus devoir le faire lorsque je viens la chercher.<br><br>
+
+4.3.2. En tant que patron de la boulangerie, je souhaite que les clients puissent payer leur commande en ligne, afin qu’ils ne doivent plus le faire lorsqu’ils viennent la chercher ce qui permettra une circulation plus fluide dans le magasin.<br><br>
