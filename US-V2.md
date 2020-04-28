@@ -18,3 +18,7 @@ Notre client, patron d’une petite boulangerie, nous a  demandé de mettre en p
  4.1. Permettre la sélection de produits dans un catalogue.<br>
  4.2. Permettre la création d’une commande (Panier).<br>
  4.3. Permettre le paiement de la commande enregistrée.<br>
+
+# User Stories:
+1.1.1 En tant que client, je souhaite avoir accès à un catalogue des produits proposés par la boulangerie et de leur prix, afin de prévoir le montant d’une commande ou à titre informatif.<br>
+1.1.2
