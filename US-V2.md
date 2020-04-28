@@ -20,5 +20,13 @@ Notre client, patron d’une petite boulangerie, nous a  demandé de mettre en p
  4.3. Permettre le paiement de la commande enregistrée.<br>
 
 # User Stories:
-1.1.1. En tant que client, je souhaite avoir accès à un catalogue des produits proposés par la boulangerie et de leur prix, afin de prévoir le montant d’une commande ou à titre informatif.<br>
-1.1.2. En tant que patron de la boulangerie, je souhaite mettre à disposition des clients un catalogue des produits que je propose avec leur prix, afin qu’ils puissent prendre connaissance de ce qui est proposé par la boulangerie.<br>
+1.1.1. En tant que client, je souhaite avoir accès à un catalogue des produits proposés par la boulangerie et de leur prix, afin de prévoir le montant d’une commande ou à titre informatif.<br><br>
+
+1.1.2. En tant que patron de la boulangerie, je souhaite mettre à disposition des clients un catalogue des produits que je propose avec leur prix, afin qu’ils puissent prendre connaissance de ce qui est proposé par la boulangerie.<br><br>
+
+1.2.1. En tant que client, je souhaite voir le menu des sandwichs que la boulangerie propose chaque semaine, afin de faire mon choix avant de venir à la boulangerie.<br><br>
+
+1.2.2. En tant que patron de la boulangerie, je souhaite mettre à disposition un menu reprenant les sandwichs disponibles en permanence ainsi que les éditions limitées et les compositions, afin que les clients puissent réfléchir à leur envie avant de venir le chercher et/ou les réserver par téléphone.<br><br>
+
+1.3.1.
+1.3.2.
