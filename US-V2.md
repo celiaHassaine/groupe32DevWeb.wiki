@@ -1,6 +1,6 @@
 # Besoins:
 Notre client, patron d’une petite boulangerie, nous a  demandé de mettre en place un site internet avec plusieurs fonctionnalitées précises. Ce site devra reprendre les points suivants: 
-1. **Informer le client des différentes nouvelles et de la production de la boulangerie:**<br><br>
+1. **Informer le client des différentes nouvelles et de la production de la boulangerie:<br><br>**
  1.1.  Mettre à disposition un catalogue des produits de la boulangerie et des prix.<br>
  1.2.  Mettre à disposition un menu des sandwichs proposés chaque semaine.<br>
  1.3.  Permettre l’affichage de communications à destination des clients.<br><br>
@@ -20,5 +20,5 @@ Notre client, patron d’une petite boulangerie, nous a  demandé de mettre en p
  4.3. Permettre le paiement de la commande enregistrée.<br>
 
 # User Stories:
-1.1.1 En tant que client, je souhaite avoir accès à un catalogue des produits proposés par la boulangerie et de leur prix, afin de prévoir le montant d’une commande ou à titre informatif.<br>
-1.1.2
+1.1.1. En tant que client, je souhaite avoir accès à un catalogue des produits proposés par la boulangerie et de leur prix, afin de prévoir le montant d’une commande ou à titre informatif.<br>
+1.1.2. En tant que patron de la boulangerie, je souhaite mettre à disposition des clients un catalogue des produits que je propose avec leur prix, afin qu’ils puissent prendre connaissance de ce qui est proposé par la boulangerie.<br>
