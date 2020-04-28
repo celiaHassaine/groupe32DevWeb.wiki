@@ -28,5 +28,16 @@ Notre client, patron d’une petite boulangerie, nous a  demandé de mettre en p
 
 1.2.2. En tant que patron de la boulangerie, je souhaite mettre à disposition un menu reprenant les sandwichs disponibles en permanence ainsi que les éditions limitées et les compositions, afin que les clients puissent réfléchir à leur envie avant de venir le chercher et/ou les réserver par téléphone.<br><br>
 
-1.3.1.
-1.3.2.
+1.3.1. En tant que client, je souhaite avoir une page d’information, afin de voir les informations importantes ou d’éventuelles promotions que la boulangerie proposerait. <br><br>
+
+1.3.2. En tant que patron de la boulangerie, je souhaite avoir une page où poster toutes les informations et communications à destination des clients, afin de transmettre d’éventuelles promotions ou messages importants comme par exemple un changement d’horaire temporaire. <br><br>
+
+2.1.1. <br><br>
+
+2.1.2. <br><br>
+
+2.2.1. <br><br>
+
+2.2.2. <br><br>
+
+2.3.1. <br><br>
