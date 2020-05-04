@@ -18,6 +18,11 @@ Les contre-mesures pour l'infrastructure du site sont assez simple. Nous devons 
 * Uniquement logiciels et services indispensables (testez avec netstat, nmap, ps)
 * Mises à jours
 * Système de protection (firewall, proxys, IDS)
+
+Les contre-mesures concernant le site en lui-même sont celles-ci:
+*  Buffer Overflow: Attention à ne pas utiliser des librairies qui ne bornent pas la taille
+des données utilisées. possibilité aussi de monitoring le code en runtime (garder le site à jour)
+* SQL Injection: valider les inputs utilisateurs (refuser les expressions irrégulières), utiliser des comptes utilisateurs a acces limité.
 Il faut également faire de tests de pénétration et utiliser un log monitor(logiciel de gestion et d'analyse des logfiles)
 ## 6. Mettre en place les contre-mesures.
 ## 7. Documenter les risques résiduels.
