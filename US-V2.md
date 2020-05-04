@@ -11,7 +11,7 @@ Notre client, patron d’une petite boulangerie de Basse-Wavre, souhaite que nou
  2.2. Mettre à disposition les différents moyens de contacter la boulangerie. <br>
  2.3. Mettre à disposition les différents réseaux sociaux de la boulangerie. <br><br>
 
-3. **Informer à propos de l’accessibilité: <br><br>**
+3. **Informer le client à propos de l’accessibilité de la boulangerie: <br><br>**
  3.1. Mettre à disposition les heures d’ouvertures de la boulangerie.<br>
  3.2. Mettre à disposition la localisation de la boulangerie.<br><br>
 
