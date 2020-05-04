@@ -1,5 +1,6 @@
 # Besoins:
-Notre client, patron d’une petite boulangerie, nous a  demandé de mettre en place un site internet avec plusieurs fonctionnalitées précises. Ce site devra reprendre les points suivants: 
+Notre client, patron d’une petite boulangerie de Basse-Wavre, souhaite que nous mettions en place un site internet pour son commerce. Il souhaite pouvoir, grâce à cela, s’en servir comme plateforme d’information, de communication, de vente mais aussi de visibilité. Pour cela, il faut que différentes options soient implémentés :  
+
 1. **Informer le client des différentes nouvelles et de la production de la boulangerie:<br><br>**
  1.1.  Mettre à disposition un catalogue des produits de la boulangerie et des prix.<br>
  1.2.  Mettre à disposition un menu des sandwichs proposés chaque semaine.<br>
