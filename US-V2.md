@@ -1,7 +1,7 @@
 # Besoins:
 Notre client, patron d’une petite boulangerie de Basse-Wavre, souhaite que nous mettions en place un site internet pour son commerce. Il souhaite pouvoir s’en servir comme plateforme d’information, de communication, de vente mais aussi de visibilité. Pour cela, il faut:  
 
-1. **Informer le client des différentes nouvelles et de la production de la boulangerie:<br><br>**
+1. **Informer le client sur la production de la boulangerie et des news lier à cette dernière:<br><br>**
  1.1.  Mettre à disposition un catalogue des produits de la boulangerie et des prix.<br>
  1.2.  Mettre à disposition un menu des sandwichs proposés chaque semaine.<br>
  1.3.  Permettre l’affichage de communications à destination des clients.<br><br>
