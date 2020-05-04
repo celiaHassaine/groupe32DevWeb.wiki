@@ -1,12 +1,15 @@
-# Analyse de la sécurité
-
 ## 1. Quels sont les biens à protéger? (données sensibles, disponibilité du site, réputation du client, ...)
 Nous voyons deux plusieurs à protéger: Les données dans la database, l'infrastructure du site et le site en lui-même.
 
 ## 2. Quelles sont leurs vulnérabilités et les menaces qui en découlent?
 Au niveau des données, elles sont vulnérables à trois niveaux: la disponibilités des données, leur intégrité et leur confidentialité. 
+
 L'infrastructure quant à elle est vulnérables au niveau des communications et de hardware. Les menaces pour la communication sont un déni de service par saturation des communications et la capture du trafic HTTP. Les menaces du hardware sont le déni de service, crash du système, pénétration du système, accès non autorisé.
-Enfin, l'administration du site
+
+Enfin, au niveau du site en lui-même, il existe 3 menaces:
+* Attaque  par injection (Butter Overflow, Shell Injection, SQL Injection et requête ORM)
+* Authentification: mauvaise gestion des mots de passe, de la session, échanges non/mal chiffrés etc.
+* XSS: Cross Site Scripting
 
 ## 3. Pour chaque menace, quels sont les risques associés? (Risque = probabilité d’occurrence de la menace x impact de la menace)
 ## 4. Classer les menaces en fonction du risque.
