@@ -15,7 +15,7 @@ Notre client, patron d’une petite boulangerie de Basse-Wavre, souhaite que nou
  3.1. Mettre à disposition les heures d’ouvertures de la boulangerie.<br>
  3.2. Mettre à disposition la localisation de la boulangerie.<br><br>
 
-4. **Permettre la prise de commande en ligne:<br><br>**
+4. **Permettre la prise de commande/la vente en ligne:<br><br>**
  4.1. Permettre la sélection de produits dans un catalogue.<br>
  4.2. Permettre la création d’une commande (Panier).<br>
  4.3. Permettre le paiement de la commande enregistrée.<br>
