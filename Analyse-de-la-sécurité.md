@@ -12,12 +12,19 @@ Enfin, au niveau du site en lui-même, il existe 3 menaces:
 * XSS, Cross Site Scripting (injection de contenu dans une page affichée/interpretée par le navigateur): redirection (fishing), vols de session/cookies, action à l'insu de la victime (envois de messages, suppression de données), déni de service (boucle infinie de pop-ups), défacement du site.
 
 ## 3. Pour chaque menace, quels sont les risques associés? (Risque = probabilité d’occurrence de la menace x impact de la menace)
-Au niveau de la base de données, ces menaces ne nous inquiètent pas trop. Etant un petit site de boulangerie, ça ne devrait pas posé de soucis de disponibilités ou d'intégrité (risque faible) . Le vol de données ne pourra être effectué que sur les produits étant donné que nous ne demanderons pas d'identification ou de paiement en ligne (risque faible). Nous mettrons tout de même une sécurité car la base de données possédant les logins de l'admin peut être en danger.
+Au niveau de la base de données, ces menaces ne nous inquiètent pas trop. Etant un petit site de boulangerie, ça ne devrait pas posé de soucis de disponibilités ou d'intégrité. Le vol de données ne pourra être effectué que sur les produits étant donné que nous ne demanderons pas d'identification ou de paiement en ligne. Nous mettrons tout de même une sécurité car la base de données possédant les logins de l'admin peut être en danger. (****risque moyen****)
 
-Au niveau de l'infrastructure, le dénie de service par saturation (risque faible) ne nous inquiète pas non plus. L'accès sera ouvert à tous, donc un accès non autorisé ne sera pas un problème. Cependant, ceci ne touche que la partie client du site. La partie admin peut être pénétrer sans autorisation (risque fort) et donc, pour cette partie, ces menaces sont assez grande et dangereuse. Le crash du système (risque moyen) est également une menace que nous devons prendre en compte.
+Au niveau de l'infrastructure, le dénie de service par saturation (****risque faible****) ne nous inquiète pas non plus. L'accès sera ouvert à tous, donc un accès non autorisé ne sera pas un problème. Cependant, ceci ne touche que la partie client du site. La partie admin peut être pénétrer sans autorisation (****risque fort****) et donc, pour cette partie, ces menaces sont assez grande et dangereuse. Le crash du système (****risque moyen****) est également une menace que nous devons prendre en compte.
 
-Au niveau du site en lui-même, l'attaque par injection (surtout sql injection) ne sera pas notre priorité mais sera pris en compte (risque moyen). La menace de l'authentification (risque faible) A COMPLETER SELON MAIL DE LA PROF.    
-## 4. Classer les menaces en fonction du risque.
+Au niveau du site en lui-même, l'attaque par injection (surtout sql injection) ne sera pas notre priorité mais sera pris en compte (****risque moyen****). La menace de l'authentification (****risque faible****) A COMPLETER SELON MAIL DE LA PROF. Enfin, le cross site scripting (****risque fort****) est une attaque qui nous inquiète plus de part la difficulté à détecter pour un client les parties ajoutées ou supprimées à son insu. De plus, celles-ci peuvent avoir une impact plus grande que les autres menaces.   
+## 4. Classer les menaces en fonction du risque. (de la moins risquées à la plus risquées)
+* Déni de service par saturation
+* Menace de l'authentification
+* Crash du système
+* Menaces liées à la base de données
+* Attaque par injection SQL
+* Accès non autorisé / pénétration du système
+* XSS
 ## 5. Identifier les contre-mesures
 Les contre-mesures pour l'infrastructure du site sont assez simple. Nous devons exclusivement communiquer en HTTPS, faire des test de pénétration, utiliser un log monitor(logiciel de gestion et d'analyse des logfiles et effectuer l'hardening du serveur: 
 * Uniquement logiciels et services indispensables (testez avec netstat, nmap, ps)
