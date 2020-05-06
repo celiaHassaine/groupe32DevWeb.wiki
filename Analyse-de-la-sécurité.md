@@ -45,5 +45,6 @@ Les contre-mesures concernant la base de données sont:
 * Monitoring/ logging
 
 ## 6. Mettre en place les contre-mesures.
+* En ce qui concerne les attaques XSS, django a par défaut un système de caractère d'échappement lorsqu'un utilisateur encode des caractères comme : <, >, ', ", &. Cela évite donc l'introduction d'un scripte malveillant. 
 ## 7. Documenter les risques résiduels.
 ## 8. Assurer la maintenance (plan de suivi, monitoring, stratégies de réaction/mitigation, ...).
