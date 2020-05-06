@@ -1,5 +1,5 @@
 ## 1. Quels sont les biens à protéger? (données sensibles, disponibilité du site, réputation du client, ...)
-Nous voyons deux plusieurs à protéger: Les données dans la database, l'infrastructure du site et le site en lui-même.
+Nous voyons plusieurs biens à protéger: Les données dans la database, l'infrastructure du site et le site en lui-même.
 
 ## 2. Quelles sont leurs vulnérabilités et les menaces qui en découlent?
 Au niveau des données, elles sont vulnérables à trois niveaux: la disponibilités des données, leur intégrité et leur confidentialité. 
@@ -9,12 +9,17 @@ L'infrastructure quant à elle est vulnérables au niveau des communications et 
 Enfin, au niveau du site en lui-même, il existe 3 menaces:
 * Attaque  par injection (Butter Overflow, Shell Injection, SQL Injection et requête ORM)
 * Authentification: mauvaise gestion des mots de passe, de la session, échanges non/mal chiffrés etc.
-* XSS: Cross Site Scripting
+* XSS, Cross Site Scripting (injection de contenu dans une page affichée/interpretée par le navigateur): redirection (fishing), vols de session/cookies, action à l'insu de la victime (envois de messages, suppression de données), déni de service (boucle infinie de pop-ups), défacement du site.
 
 ## 3. Pour chaque menace, quels sont les risques associés? (Risque = probabilité d’occurrence de la menace x impact de la menace)
+Au niveau de la base de données, ces menaces ne nous inquiètent pas trop. Etant un petit site de boulangerie, ça ne devrait pas posé de soucis de disponibilités ou d'intégrité (risque faible) . Le vol de données ne pourra être effectué que sur les produits étant donné que nous ne demanderons pas d'identification ou de paiement en ligne (risque faible). Nous mettrons tout de même une sécurité car la base de données possédant les logins de l'admin peut être en danger.
+
+Au niveau de l'infrastructure, le dénie de service par saturation (risque faible) ne nous inquiète pas non plus. L'accès sera ouvert à tous, donc un accès non autorisé ne sera pas un problème. Cependant, ceci ne touche que la partie client du site. La partie admin peut être pénétrer sans autorisation (risque fort) et donc, pour cette partie, ces menaces sont assez grande et dangereuse. Le crash du système (risque moyen) est également une menace que nous devons prendre en compte.
+
+Au niveau du site en lui-même, l'attaque par injection (surtout sql injection) ne sera pas notre priorité mais sera pris en compte (risque moyen). La menace de l'authentification (risque faible) A COMPLETER SELON MAIL DE LA PROF.    
 ## 4. Classer les menaces en fonction du risque.
 ## 5. Identifier les contre-mesures
-Les contre-mesures pour l'infrastructure du site sont assez simple. Nous devons exclusivement communiquer en HTTPS.Nous devons effectuer l'hardening du serveur: 
+Les contre-mesures pour l'infrastructure du site sont assez simple. Nous devons exclusivement communiquer en HTTPS, faire des test de pénétration, utiliser un log monitor(logiciel de gestion et d'analyse des logfiles et effectuer l'hardening du serveur: 
 * Uniquement logiciels et services indispensables (testez avec netstat, nmap, ps)
 * Mises à jours
 * Système de protection (firewall, proxys, IDS)
@@ -23,7 +28,15 @@ Les contre-mesures concernant le site en lui-même sont celles-ci:
 *  Buffer Overflow: Attention à ne pas utiliser des librairies qui ne bornent pas la taille
 des données utilisées. possibilité aussi de monitoring le code en runtime (garder le site à jour)
 * SQL Injection: valider les inputs utilisateurs (refuser les expressions irrégulières), utiliser des comptes utilisateurs a acces limité.
-Il faut également faire de tests de pénétration et utiliser un log monitor(logiciel de gestion et d'analyse des logfiles)
+* Authentification: Authentification multi-facteur (facteur de connaissance, d'inhérence et de possession), ne pas utiliser de mots de passe par défaut, Vérification de la complexité des mots de passe, limiter le nombre de tentatives de login et les logers, Générer les IDs de serveur de manière aléatoire avec suffisamment d'entropie, ne pas les afficher dans les URLs et les invalider après logout, inaction ou time-out.
+* XSS: utiliser un framework qui évite les failles XSS, valider les données venant des requêtes http, voir OWASP.
+
+Les contre-mesures concernant la base de données sont:
+* Accès sécurisé à la DB (isolation/pas accessible publiquement ni physiquement, Accès au serveur web via utilisateur non privilégié, firewall spécialisé, authentification forte)
+* Choix des données (minimiser la valeur des données accessible au serveur web en utilisant un autre stockage plus sécuriser en complément)
+* Sauvegarde
+* Monitoring/ logging
+
 ## 6. Mettre en place les contre-mesures.
 ## 7. Documenter les risques résiduels.
 ## 8. Assurer la maintenance (plan de suivi, monitoring, stratégies de réaction/mitigation, ...).
