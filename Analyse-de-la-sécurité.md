@@ -49,3 +49,5 @@ Les contre-mesures concernant la base de données sont:
 * Django a aussi un système de protection intégré contre les injections de requêtes SQL. Cette protection va permettre d'échapper les paramètres fournis par l'utilisateur.
 ## 7. Documenter les risques résiduels.
 ## 8. Assurer la maintenance (plan de suivi, monitoring, stratégies de réaction/mitigation, ...).
+La première idée serait de pouvoir sauvegarder toutes les données. En cas de piratage ou de quelques problèmes, nous pourront remettre le site à zéro sans avoir peur de perdre ces données.
+Heureusement, django nous met à disposition une "maintenance mode". Celle-ci n'est pas encore connue parfaitement mais elle semble à première vue être une bonne piste. Nous nous y pencherons plus profondément et l'intègrerons dès que le site sera complètement fini.
