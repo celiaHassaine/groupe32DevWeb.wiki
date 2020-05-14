@@ -1,0 +1,1 @@
+Cette semaine, Nous avons sérieusement travaillé sur le problème de base de donnée que certains avaient. Nous avons créé un environnement virtuel pour chacun qui reprend les données de nos bases de données respectives. De plus, au niveau du projet, les requêtes vers l'api sont maintenant possible et visible au niveau de la page d'accueil. 
