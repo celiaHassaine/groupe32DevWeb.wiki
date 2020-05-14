@@ -1,1 +1,8 @@
-Cette semaine, Nous avons sérieusement travaillé sur le problème de base de donnée que certains avaient. Nous avons créé un environnement virtuel pour chacun qui reprend les données de nos bases de données respectives. De plus, au niveau du projet, les requêtes vers l'api sont maintenant possible et visible au niveau de la page d'accueil. 
+# Base de données
+Au niveau de la base de donnée, Nous avons réglé le problème qui bloquait certains de l'équipe. Nous y avons passé plusieurs heures afin d'optimiser l'environnement de travail et de s'assurer aucun autre problème.
+
+# Projets: Frontend
+Les requêtes vers l'API sont maintenant possible et sont visible au niveau de la page d'accueil.
+
+
+# TODO list
