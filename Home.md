@@ -18,8 +18,7 @@ Il faudra donc: <br><br>
 ### Thème 2: Améliorer la visibilité de la boulangerie:<br>
 Il faudra donc: <br><br>
  2.1. Optimisation du référencement sur internet.<br>
- 2.2. Mettre à disposition les différents moyens de contacter la boulangerie. <br>
- 2.3. Mettre à disposition les différents réseaux sociaux de la boulangerie. <br><br>
+ 2.2. Mettre à disposition les différents moyens de contacter la boulangerie. <br><br>
 
 ### Thème 3: Informer le client à propos de l’accessibilité de la boulangerie: <br>
 Il faudra donc: <br><br>
