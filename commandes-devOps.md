@@ -1,7 +1,9 @@
-sauvegarde les données encodées dans notre db de démo:\n
+sauvegarde les données encodées dans notre db de démo:
+
 python3 manage.py dumpdata produits --indent 4 -o produits/fixtures/demo.json
 
-Dans bashrc macro pour reset la db quand changement dans le code:\n
+Dans bashrc macro pour reset la db quand changement dans le code:
+
 function resetboulangerie() {
     sudo mysqladmin drop projetBoulangerie -f && \
     sudo mysqladmin create projetBoulangerie && \
