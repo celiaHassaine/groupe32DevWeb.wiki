@@ -10,7 +10,7 @@ function resetboulangerie() {
     sudo mysqladmin drop projetBoulangerie -f && \
     sudo mysqladmin create projetBoulangerie && \
     python3 manage.py migrate && \
-    python3 manage.py loaddata demo.json && \
-    python3 manage.py createsuperuser --username flo --email theysflorent@gmail.com --skip-checks
+    python3 manage.py createsuperuser --username flo --email theysflorent@gmail.com --skip-checks && \
+    python3 manage.py loaddata demo.json
 }
 ```
