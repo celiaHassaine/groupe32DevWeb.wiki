@@ -1,8 +1,8 @@
-Racine du repo: divers fichiers de documentation
+Racine du repo / : divers fichiers de documentation
 
-Dossier src: racine du projet Django
+Dossier src/ : racine du projet Django
 * requirements.txt: modules nécessaires à installer avec pip
-* media: dossier contenant les fichiers uploadés
+* media/ : dossier contenant les fichiers uploadés
 
 Découpe du projet en "apps" Django:
 - boulangerie: settings et layout du site, page d'accueil
@@ -10,3 +10,9 @@ Découpe du projet en "apps" Django:
 - news: actualités (modèle et admin)
 - produits: gestion et affichage des produits et des commandes
 
+Dans chaque "app":
+- fixtures/ : données de demo
+- migrations/ : création/migration base de données
+- static/ : JS et CSS
+- templates/ : html
+- racine de l'app / : fichiers model, admin, controller, ...
