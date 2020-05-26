@@ -4,7 +4,7 @@ Le projet fut créer afin de correspondre aux demandes du client actuelles. Le s
 
 Dans le cas d’éventuelles ajout, il pourrait,par exemple, y avoir des améliorations au niveau du système de commande via le site, en créant un système de compte utilisateurs qui permettrait de mettre en place un historique des commandes passées ou encore l’ajout d’une nouvelle commande avec exactement le même contenu que la précédente ou qu’une plus vieille. 
 
-Dans le cas d’éventuelles possibilités d’ajout, on pourrait imaginer un système de compte utilisateurs permettant par exemple la sauvegarde d’un historique d’achat/ commande en permettant de recommander directement une commande de l’historique.
+Dans le cas d’éventuelles possibilités d’ajout, nous pourrions ajouter un système de compte visiteur dans lequel ce dernier aurait son historique d’achat et pourrait refaire une commande déjà faite précédemment via son compte.
 
-Dans le cas d’amélioration, nous pourrions permettre l’ajout dans les moyens de contact une liste de réseaux sociaux lier à la boulangerie, ou encore un système de trie sur les news.
+Dans le cas d’amélioration, nous pourrions permettre l’ajout dans les moyens de contact une liste de réseaux sociaux lier à la boulangerie, ou encore un système de trie sur les news. Nous pourrions aussi imaginer , malgré le fait que nous l’avons déjà modifier, rendre la plateforme admin plus user friendly pour le patron.
 
