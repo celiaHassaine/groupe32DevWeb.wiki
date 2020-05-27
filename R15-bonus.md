@@ -46,3 +46,7 @@ Le projet fut créé afin de correspondre aux demandes actuelles du client. Le s
 Dans le cas d’éventuelles possibilités d’ajout, nous pourrions ajouter un système de compte visiteur. Ce dernier aurait son historique d’achat et pourrait refaire une commande déjà faite précédemment via son compte.
 
 Dans le cas d’amélioration, nous pourrions permettre l’ajout, dans les moyens de contact, une liste de réseaux sociaux liés à la boulangerie, ou encore un système de tri sur les news. Nous pourrions aussi imaginer , malgré le fait que nous l’avons déjà modifié, rendre la plateforme admin plus user friendly pour le patron.
+
+## Analytics
+
+Nous avons mis  en place un Google Analytics lié à notre site internet afin d'avoir une idée du trafic visiteurs et d'autres statistiques qui pourront nous aider à améliorer le site. 
