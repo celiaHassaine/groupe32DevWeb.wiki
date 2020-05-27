@@ -1,0 +1,6 @@
+Interactions client.
+
+
+En ce qui concerne les interactions avec le patron de la boulangerie, la tâche fut relativement facile. En effet, l’un des membres du groupe est employé en tant qu’étudiant chez Monsieur.  Fréquemment, et ce même pendant le confinement (la boulangerie était ouverte), il était possible de parlé avec le patron afin de connaître son avis sur une maquette ou une précision à propos d’ un point mal compris. Les rencontres étaient donc fréquentes mais non fixe. Du fait qu’il n’ai que peu de temps à nous conssacrer, nous devions l’avertir de notre souhait de rencontre pour en suite établir une date de rendez-vous.
+
+Sur la quasi totalité du projet, nous avons pu garder contact convenable avec lui. Nous avons eu l’occasion d’avoir une première impression de sa part à l’apparence du site et au style. Le retour fut positive, malheureusement nous n’avons jusqu’à présent eu l’occasion de lui faire tester le projets avant la soumission de ce rapport. Cela du à une absence de réponse de la part de notre client.
