@@ -45,14 +45,14 @@
 
 ****Fonctionnement et détails****
 
-Cette user story possède une partie du menu bien à elle, l’onglet « nos produits » permettant,lorsque cliqué, d'aller sur l'url "/produits/categories" qui va, grâce une requête get, afficher la liste de toutes les catégories de produits de la boulangerie(1) comme par exemple les pains, les viennoiseries, la fine boulangerie, etc. Une fois que le visiteur va cliquer sur le nom ou l'image d'une des catégorie il sera redirigé vers l'url "/produits/categorie/[CATEGORIE_ID]" qui va faire une requête get à la db pour afficher les produits appartenant à la id de la catégorie(2).
+Cette user story possède une partie du menu bien à elle, l’onglet « nos produits ». Celui-ci permet,lorsqu'on le sélectionne, d'aller sur l'url "/produits/categories". Grâce une requête get, la liste de toutes les catégories de produits de la boulangerie(1) sera affichée, comme par exemple les pains, les viennoiseries, la fine boulangerie, etc. Une fois que le visiteur va cliquer sur le nom ou l'image d'une des catégorie il sera redirigé vers l'url "/produits/categorie/[CATEGORIE_ID]" qui fera une requête get à la db pour afficher les produits appartenant à la id de la catégorie(2).
 
 (1) ![](https://github.com/celiaHassaine/groupe32DevWeb/blob/master/screenshot%20site/liste_categorie.png)
 (2)![](https://github.com/celiaHassaine/groupe32DevWeb/blob/master/screenshot%20site/liste_produits.png)
 
 La marchandise et les catégories sont encodées dans une base de données et modifiables via la plateforme admin qui sera accessible au patron. Pourquoi cette accessibilité? 
 
-Dans le cas où ce dernier fait une modification des prix en magasin, il doit avoir la possibilité de le faire pour le site aussi. Lui donné accès à cette plateforme lui permettra alors de gérer lui même ce qui doit être adapté et affiché dans le catalogue. Cela lui donne donc les moyens de modifier mais aussi de supprimer ou d’ajouter des éléments.
+Dans le cas où ce dernier fait une modification des prix en magasin, il doit avoir la possibilité de le faire pour le site aussi. Lui donner accès à cette plateforme lui permettra alors de gérer lui même ce qui doit être adapté et affiché dans le catalogue. Cela lui donne donc les moyens de modifier mais aussi de supprimer ou d’ajouter des éléments.
 
 Toutes les modifications de la part du patron sur la plateforme admin seront aussi appliquées dans la base de données ainsi que sur l’affichage du catalogue. Par exemple, le patron ajoute un nouveau pain dans la catégorie « Pain », les données du nouveau produit seront insérées dans la base de données et le nouveau pain apparaîtra avec son prix sur le site.
 
@@ -65,15 +65,15 @@ Pour le patron de la boulangerie, l’objectif est rempli à partir du moment o�
 
 **Fonctionnement et détails**
 
-Pour le patron de la boulangerie, il est important que ses clients puissent voir, quand ils le veulent, les différents sandwichs proposés en semaine. Nous avons alors décidé de mettre en évidence, dans notre liste des sandwichs, ceux qui font partie de l'offre spéciale de la semaine. Pour cela, comme dans l'user story précédente l'utilisateur devra passer par l'url de nos catégorie, une fois qu'il aura cliqué sur la catégorie des sandwichs les sandwichs ayant une offre spécial seront mis en valeur grâce à une icône d'étoile à coté de leur nom et la bordure de leur cadre sera de couleur différente(3).Grâce à l'outil d'administration, il suffira au patron de cocher l'option "spécial" pour dire que ce sandwich doit être mis en valeur et de décocher l'option "en vente" lorsque celui-ci ne fait plus partie de la rotation de la semaine(4).
+Pour le patron de la boulangerie, il est important que ses clients puissent voir, quand ils le veulent, les différents sandwichs proposés en semaine. Nous avons alors décidé de mettre en évidence, dans notre liste des sandwichs, ceux qui font partie de l'offre spéciale de la semaine. Pour cela, comme dans l'user story précédente l'utilisateur devra passer par l'url de nos catégories, une fois qu'il aura cliqué sur la catégorie des sandwichs, les sandwichs ayant une offre spéciale seront mis en valeur grâce à une icône d'étoile à coté de leur nom et la bordure de leur cadre sera de couleur différente(3).Grâce à l'outil d'administration, il suffira au patron de cocher l'option "spécial" pour dire que ce sandwich doit être mis en valeur et de décocher l'option "en vente" lorsque celui-ci ne fait plus partie de la rotation de la semaine(4).
 
 (3) ![](https://github.com/celiaHassaine/groupe32DevWeb/blob/master/screenshot%20site/liste_sandwichs.png)
 (4) ![](https://github.com/celiaHassaine/groupe32DevWeb/blob/master/screenshot%20site/administration_sandwich.png)
-Le fonctionnement est similaire au niveau des données des sandwichs, que pour le catalogue. C’est à dire, les modifications apportées par le patron dans la partie admin seront appliquées aussi sur le site et dans la base de données. 
+Le fonctionnement est similaire au niveau des données des sandwichs que pour le catalogue. C’est à dire, les modifications apportées par le patron dans la partie admin seront appliquées aussi sur le site et dans la base de données. 
 
 ****Critère d’acceptation****
 
-Pour le patron, l’objectif est rempli si les différents sandwichs sont accessibles facilement et par tous sur le site.
+Pour le patron, l’objectif est rempli si les différents sandwichs sont accessibles facilement et partout sur le site.
 
 
 ## US → 1.3.2. <br>
