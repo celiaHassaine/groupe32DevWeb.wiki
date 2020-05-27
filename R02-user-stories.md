@@ -65,8 +65,10 @@ Pour le patron de la boulangerie, l’objectif est rempli à partir du moment o�
 
 **Fonctionnement et détails**
 
-Pour notre client, il était important que ses clients puissent voir, quand ils le veulent, les différents sandwichs proposés en semaine. Nous avons alors décidé de mettre en évidence, dans notre liste des sandwichs, ceux qui font partie de l'offre spéciale de la semaine. Grâce à l'outil d'administration, il suffira au patron de cocher l'option "spécial" pour dire que ce sandwich doit être mis en valeur et de décocher l'option "en vente" lorsque celui-ci ne fait plus partie de la rotation de la semaine.
+Pour le patron de la boulangerie, il est important que ses clients puissent voir, quand ils le veulent, les différents sandwichs proposés en semaine. Nous avons alors décidé de mettre en évidence, dans notre liste des sandwichs, ceux qui font partie de l'offre spéciale de la semaine. Pour cela, comme dans l'user story précédente l'utilisateur devra passer par l'url de nos catégorie, une fois qu'il aura cliqué sur la catégorie des sandwichs les sandwichs ayant une offre spécial seront mis en valeur grâce à une icône d'étoile à coté de leur nom et la bordure de leur cadre sera de couleur différente(3).Grâce à l'outil d'administration, il suffira au patron de cocher l'option "spécial" pour dire que ce sandwich doit être mis en valeur et de décocher l'option "en vente" lorsque celui-ci ne fait plus partie de la rotation de la semaine(4).
 
+(3) ![](https://github.com/celiaHassaine/groupe32DevWeb/blob/master/screenshot%20site/liste_sandwichs.png)
+(4) ![](https://github.com/celiaHassaine/groupe32DevWeb/blob/master/screenshot%20site/administration_sandwich.png)
 Le fonctionnement est similaire au niveau des données des sandwichs, que pour le catalogue. C’est à dire, les modifications apportées par le patron dans la partie admin seront appliquées aussi sur le site et dans la base de données. 
 
 ****Critère d’acceptation****
@@ -81,9 +83,12 @@ Pour le patron, l’objectif est rempli si les différents sandwichs sont access
 
 La communication d’informations avec ses clients est un point important pour le patron de la boulangerie. Il veut donc pouvoir, comme sur certains sites,  avoir un genre de mur qui permettrait d’afficher toutes les annonces qu’il voudrait rendre accessibles aux clients.
 
-Afin de ne pas rendre la tâche plus difficile avec des manipulations inutiles, nous avons pris la décisions d’ajouter une fonction supplémentaire à notre plateforme admin qui permettrait à notre client d’encoder des annonces qui, lors de l’enregistrement, seraient affichées directement sur le site.
+Nous avons décidé que notre page d'accueil allait afficher les dernières nouvelles(5), quand nous arrivons donc à l'url "/" de notre site nous faisons une requête get pour afficher les actualités encodées dans notre base de données.
 
-Lors de l’enregistrement d’une nouvelle annonce, les informations sont inscrites dans la base de données et directement affichées sur la page d’accueil du site afin que cela soit la première chose visible par les visiteurs. Un système d’ancienneté est implémenté afin que seules les x plus récentes soient visibles. 
+Lors de l’enregistrement d’une nouvelle annonce(6), les informations sont inscrites dans notre base de données. Un système d’ancienneté est implémenté afin que seules les trois actualités les plus récentes soient visibles. 
+
+(5) ![](https://github.com/celiaHassaine/groupe32DevWeb/blob/master/screenshot%20site/liste_actualit%C3%A9s.png)
+(6) ![](https://github.com/celiaHassaine/groupe32DevWeb/blob/master/screenshot%20site/admin_news.png)
 
 **Critère d’acceptation**
 
