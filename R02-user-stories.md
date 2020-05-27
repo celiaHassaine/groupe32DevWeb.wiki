@@ -46,6 +46,7 @@
 ****Fonctionnement et détails****
 
 Cette user story possède une partie du menu bien à elle, l’onglet « nos produits » permettant,lorsque cliqué, d'aller sur l'url "/produits/categories" qui va, grâce une requête get, afficher la liste de toutes les catégories de produits de la boulangerie(1) comme par exemple les pains, les viennoiseries, la fine boulangerie, etc. Une fois que le visiteur va cliquer sur le nom ou l'image d'une des catégorie il sera redirigé vers l'url "/produits/categorie/[CATEGORIE_ID]" qui va faire une requête get à la db pour afficher les produits appartenant à la id de la catégorie(2).
+
 (1) ![](https://github.com/celiaHassaine/groupe32DevWeb/blob/master/screenshot%20site/liste_categorie.png)
 (2)![](https://github.com/celiaHassaine/groupe32DevWeb/blob/master/screenshot%20site/liste_produits.png)
 
