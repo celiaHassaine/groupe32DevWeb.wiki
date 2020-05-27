@@ -4,7 +4,7 @@ Les points suivants sont en particulier testés :
 - Les méthodes `__str__` notamment utilisées dans l'interface admin.
 - Les méthodes permettant de valider les liens entre produits et leurs attributs qui sont reçus du client JS et qui doivent donc être validés.
 - Les méthodes permettant de séparer les attributs et les valeurs selon leur types, ce qui est nécessaire à leur bon affichage sur le site.
-- Les methodes permettant d'ajouter ou de mettre à jour un produit dans le panier.
+- Les méthodes permettant d'ajouter ou de mettre à jour un produit dans le panier.
 - Les méthodes calculant le prix des produits en fonction des attributs et quantités choisies, ainsi que le prix total de la commande sur base de tous les produits choisis.
 
 Ils sont présents dans le dossier `src/produits/tests.py`
