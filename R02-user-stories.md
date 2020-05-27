@@ -45,7 +45,7 @@
 
 ****Fonctionnement et détails****
 
-Cette us possède une partie du menu bien à elle, l’onglet « nos produits » permettant de se rendre sur la liste de toutes les catégories de produits de la boulangerie comme par exemple les pain, les couques, la fine boulangerie, etc. Ne seront affichés par la suite que les produits appartenant à la catégorie sélectionnée par le visiteur. Les prix seront, comme demandé, indiqué sous le nom du produit. 
+Cette user story possède une partie du menu bien à elle, l’onglet « nos produits » permettant,lorsque cliqué, d'aller sur l'url "/produits/categories" qui va, grâce une requête get, afficher la liste de toutes les catégories de produits de la boulangerie(1) comme par exemple les pains, les viennoiseries, la fine boulangerie, etc. Une fois que le visiteur va cliquer sur le nom ou l'image d'une des catégorie il sera redirigé vers l'url "/produits/categorie/[CATEGORIE_ID]" qui va faire une requête get à la db pour afficher les produits appartenant à la id de la catégorie(2).
 
 La marchandise et les catégories sont encodées dans une base de données et modifiables via la plateforme admin qui sera accessible au patron. Pourquoi cette accessibilité? 
 
