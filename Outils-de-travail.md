@@ -1,4 +1,4 @@
-Pour ce projet plusieurs outils ont été utilisés. Voici les liens:
+Pour ce projet, plusieurs outils ont été utilisés. Voici les liens:
 
 Trello: https://trello.com/b/PEblbbkD/projet-web
 
