@@ -29,3 +29,5 @@ Dans chaque "app":
 - initialiser la base de données (cf. commandes dev op)
 - copier les fichiers de demo (images) dans /media
 - générer les fichiers static `python3 manage.py collectstatic`
+
+https://docs.djangoproject.com/en/3.0/howto/deployment/checklist/
