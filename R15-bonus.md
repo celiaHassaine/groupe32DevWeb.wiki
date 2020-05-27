@@ -4,7 +4,7 @@ Installation des dépendances (modules python):
 
 `pip3 install -r requirements.txt`
 
-Ssauvegarde les données encodées dans notre db de démo:
+Sauvegarde les données encodées dans notre db de démo:
 
 `python3 manage.py dumpdata produits --indent 4 -o produits/fixtures/demo.json`
 
