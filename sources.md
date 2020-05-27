@@ -13,6 +13,7 @@
 * https://stackoverflow.com/questions/10181344/mysql-exceptions-operationalerror-1045-access-denied-for-user-rootlocalh/14683892
 * https://stackoverflow.com/questions/33735600/how-to-run-manage-py-runserver-in-django
 * https://stackoverflow.com/questions/33618656/python-windowserror-error-123-the-filename-directory-name-or-volume-label-s
+* https://stackoverflow.com/questions/46619039/django-db-utils-operationalerror-1045-access-denied-for-user-rootlocalho/46619093
 
 ### staticfiles
 * https://www.youtube.com/watch?v=Tt3mgy2ECug
