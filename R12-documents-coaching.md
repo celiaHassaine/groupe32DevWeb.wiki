@@ -48,7 +48,7 @@ Un premier visuel est créé pour la page principal du site. Nous avons fait sim
 * Se renseigner sur le meilleur moyen d'implémenter notre API.
 * Se renseigner et mettre en place un système de panier pour le magasin qui permettrait, grâce à des cookies, de garder en mémoire le panier pendant que l'utilisateur surfe sur le site.
 
-#Etat d'avancement pour la semaine du 14 mai
+# Etat d'avancement pour la semaine du 14 mai
 
 ## Base de données
 Au niveau de la base de données, nous avons réglé le problème qui bloquait certains membres de l'équipe. Nous y avons passé plusieurs heures afin d'optimiser l'environnement de travail et de s'assurer aucun autre problème.
