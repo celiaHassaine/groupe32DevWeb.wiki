@@ -50,3 +50,8 @@ Dans le cas d’amélioration, nous pourrions permettre l’ajout, dans les moye
 ## Analytics
 
 Nous avons mis  en place un Google Analytics lié à notre site internet afin d'avoir une idée du trafic visiteurs et d'autres statistiques qui pourront nous aider à améliorer le site. 
+
+## Responsive
+
+Nous avons pris le temps de tester si notre site était bien responsive ou non sur l'outil de Google mise à la disposition du grand public. Ce dernier nous a noté 91% ce qui est un très bon score pour un site internet.
+![responsive test results](https://github.com/celiaHassaine/groupe32DevWeb/blob/master/responsive.PNG)
