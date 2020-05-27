@@ -1,6 +1,6 @@
 # User Stories:
 
-**Attention:** L'ordre des US ci-dessous sont classées allant des plus important(1.1) au moins important (4.2.2)
+**Attention:** Les US ci-dessous sont classées allant des plus importantes (1.1) au moins importantes (4.2.2)
 
 1.1.1. En tant que client, je souhaite avoir accès à un catalogue des produits proposés par la boulangerie et de leur prix, afin de prévoir le montant d’une commande ou à titre informatif et ainsi ne pas devoir appeler ou aller à la boulangerie pour avoir l’information.<br><br>
 
