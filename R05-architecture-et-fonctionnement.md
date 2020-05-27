@@ -19,6 +19,14 @@ Dans chaque "app":
 - templates/ : html
 - racine de l'app / : fichiers model, admin, controller, tests...
 
+## Fonctionnement du site 
+
+- récupérer l'url reçue du client et la comparer aux url enregistrées dans nos url partterns. (fichier urls.py de l'app)
+- appel le controleur correspondant.
+- le controleur va chercher les données en db et les renvoie vers le template ou en json. (fichier views.py de l'app)
+- template formate les données pour les mettre en html. ( fichier .html)
+
+
 ## technique de déploiement du site
 - installation apache2
 - configuration apache2 (`/etc/apache2/sites-enabled`)
