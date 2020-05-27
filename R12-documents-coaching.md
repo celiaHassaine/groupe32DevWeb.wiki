@@ -48,6 +48,9 @@ Un premier visuel est créé pour la page principal du site. Nous avons fait sim
 * Se renseigner sur le meilleur moyen d'implémenter notre API.
 * Se renseigner et mettre en place un système de panier pour le magasin qui permettrait, grâce à des cookies, de garder en mémoire le panier pendant que l'utilisateur surfe sur le site.
 
+# Etat d'avancement pour la semaine du 7 mai
+
+Cette semaine, Il n'y a pas eu d'avancement particulier. Deux des membres ont toujours un problème pour faire tourner le serveur à cause de la base de données. Cela dit, nous avons bien réfléchi à la sécurité et nous avons rassemblé les points importants sur une page wiki.
 # Etat d'avancement pour la semaine du 14 mai
 
 ## Base de données
