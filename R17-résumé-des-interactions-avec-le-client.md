@@ -1,3 +1,5 @@
+## Interactions client
+
 En ce qui concerne les interactions avec le patron de la boulangerie, la tâche fut relativement facile.  En effet, l’un des membres du groupe est employé en tant qu’étudiant chez ce dernier.  Fréquemment, et ce même pendant le confinement, la boulangerie étant ouverte, il était possible de parler avec le patron afin de connaître son avis sur une maquette ou une précision à propos d’ un point mal compris. Les rencontres étaient donc fréquentes mais non fixes. Du fait qu’il n’ait que peu de temps à nous consacrer, nous devions l’avertir de notre souhait de rencontres pour en suite établir une date de rendez-vous. 
 
 Toutefois, malgré des demandes répétées et de nombreux contacts, nous n’avons pas eu accès aux fichiers demandés (listing des produits, etc). Nous avons, donc, dû construire certaines parties du site avec des connaissances et des suppositions de la part du membre de notre groupe travaillant dans la boulangerie.
