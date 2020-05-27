@@ -20,3 +20,12 @@ Dans chaque "app":
 - racine de l'app / : fichiers model, admin, controller, tests...
 
 ## technique de déploiement du site
+- installation apache2
+- configuration apache2 (`/etc/apache2/sites-enabled`)
+- certbot pour https
+- copier les fichiers source sur le serveur (via git -> clé de déploiement)
+- installer les dépendences python via pip (dans virtual env)
+- configurer le fichier `.env` dans l'app boulangerie
+- initialiser la base de données (cf. commandes dev op)
+- copier les fichiers de demo (images) dans /media
+- générer les fichiers static `python3 manage.py collectstatic`
