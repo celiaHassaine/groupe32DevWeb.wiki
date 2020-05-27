@@ -1,3 +1,5 @@
+## **Fonctionnement du groupe**
+
 Dès le début du projet, nous avons machinalement travaillé par objectifs. Une à deux fois par semaines, nous nous rencontrions afin de parler de ce qui avait été fait et de quelles étaient les tâches à venir. Nous finissions par une répartition des tâches en fonction de qui était le plus apte à la remplir ou dans la meilleure position et nous fixions le rendez-vous suivant.
 
 Entre deux réunion, chacun accomplissait sa tâche. Dans le cas ou l’un des membres finissait en avance, il proposait son aide aux autres afin que chacun puissent avoir fini au moment voulu ou bien sur le point de finir. Nous avons maintenu ce fonctionnement tout du long.
