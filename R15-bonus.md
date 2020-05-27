@@ -54,3 +54,4 @@ Nous avons mis  en place un Google Analytics lié à notre site internet afin d'
 ## Responsive
 
 Nous avons pris le temps de tester si notre site était bien responsive ou non sur l'outil de Google mise à la disposition du grand public. Ce dernier nous a noté 91% ce qui est un très bon score pour un site internet.
+![Responsive test results](https://github.com/celiaHassaine/groupe32DevWeb/blob/master/resultat.PNG)
