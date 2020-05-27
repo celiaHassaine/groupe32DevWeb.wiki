@@ -11,7 +11,7 @@ Ils sont présents dans le dossier `src/produits/tests.py`
 Ils sont basés sur la classe `TestCase` fournie par Django.
 Un `setUp` est défini afin d'initialiser l'état du système avant chaque test, afin qu'ils contiennent quelques données de produits, d'attributs, et de valeurs couvrant le plus de cas possibles.
 
-Le coverage est de 100% pour ces modèles. Le rapport de coverage se trouve dans le dossier src/htmlcov/index.html
+Le coverage est de 100% pour ces modèles. Le rapport de coverage se trouve dans le dossier `src/htmlcov/index.html`
 Le coverage global du code python est de 89%.
 
 ---
