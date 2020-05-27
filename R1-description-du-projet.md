@@ -36,9 +36,3 @@ Il faudra donc: <br><br>
  4.1. Permettre la sélection de produits dans un catalogue.<br>
  4.2. Permettre la création d’une commande (Panier).<br>
  4.3. Permettre le paiement de la commande enregistrée.<br>
-
-Pour ce projet, plusieurs outils de gestion ont été utilisés. Voici les liens:
-
-Trello: https://trello.com/b/PEblbbkD/projet-web
-
-Clockify: https://clockify.me/tracker
